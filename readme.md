@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="200" src="https://i.ibb.co/Xkz4HqyC/github-header-banner.png"  />
+  <a href='https://postimg.cc/5jkD9Xbf' target='_blank'><img src='https://i.postimg.cc/MKWwDBLf/github-header-banner-2.png' border='0' alt='github-header-banner-2'/></a>
 </div>
 
 ###
@@ -14,7 +14,8 @@
 
 <p align="left"> <span style="font-size: 1rem; font-weight: bold;">I'm software engineer. Passionate to design and develop scalable, maintainable and highly available   web applications. Love to solve the problems and continuously upgrade myself. </span>  <br><br>- 🔭 I’m currently working on <a href="https://github.com/SuyashMehare/pharmacy-frontend">Pharmacy Application</a><br>- 📚 I'm currently learning <strong>MERN Stack technologies.</strong> <br>- 📫 Reach me at: <strong>suyashmehare04@gmail.com</strong><br>- 👨‍💻 Check out my work at, <a href="">suyashmehare.netlify.app</a></p>
 
-###
+<hr/>
+
 
 <h3 align="left">🔗 Connect me</h3>
 
@@ -26,8 +27,8 @@
   </a>
 </div>
 
-###
-###
+<br/>
+
 
 <h3 align="left">🛠 Language and tools</h3>
 
@@ -75,7 +76,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" height="40" alt="socketio logo"  />
 </div>
 
-###
+<br/>
 
 <h3 align="left">📊   Github Stats :</h3>
 
